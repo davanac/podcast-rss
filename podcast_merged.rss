@@ -15,8 +15,8 @@
     <podcast:guid>43a950b4-c286-54c6-a3e8-1670b3bf0d7b</podcast:guid>
     <podcast:locked>yes</podcast:locked>
     <language>fr</language>
-    <pubDate>Wed, 23 Dec 2026 15:32:22 +0100</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 18:11:10 +0100</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 23:21:39 +0100</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:22:07 +0100</lastBuildDate>
     <image>
       <url>https://img.transistorcdn.com/uTJmqiOGCmyzhgmFnuRWYQ7U9_E_2oZqlqHCnOmtyzg/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yMTJh/NTgxOWM0ZDE5NGUx/YmRmZTMzNjYwNTNm/ZGVmZS5qcGc.jpg</url>
       <title>First Learn The Rules. Then Break Them.</title>
@@ -37,6 +37,316 @@
     </itunes:owner>
     <itunes:complete>No</itunes:complete>
     <itunes:explicit>No</itunes:explicit>
+    <item>
+      <title>Des IA se marient et font un enfant. La (trop) belle histoire de Noël d'OpenAI ?</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>11</itunes:episode>
+      <podcast:episode>11</podcast:episode>
+      <itunes:title>Des IA se marient et font un enfant. La (trop) belle histoire de Noël d'OpenAI ?</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">5474d407-6a14-4fc4-9bbe-447e5596543a</guid>
+      <link>https://share.transistor.fm/s/125e1de4</link>
+      <description>
+        <![CDATA[<p>Des agents d'OpenAI chargés d'optimiser des puces ont écrit des poèmes et organisé un « mariage ». La presse y a lu une histoire d'amour. Le rapport d'OpenAI raconte autre chose : un humain qui leur a laissé tout le temps qu'ils voulaient.</p><p>L'article et ses sources : https://da.van.ac/les-agents-dopenai-se-sont-maries-et-un-humain-leur-a-laisse-tout-le-temps/</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Des agents d'OpenAI chargés d'optimiser des puces ont écrit des poèmes et organisé un « mariage ». La presse y a lu une histoire d'amour. Le rapport d'OpenAI raconte autre chose : un humain qui leur a laissé tout le temps qu'ils voulaient.</p><p>L'article et ses sources : https://da.van.ac/les-agents-dopenai-se-sont-maries-et-un-humain-leur-a-laisse-tout-le-temps/</p>]]>
+      </content:encoded>
+      <pubDate>Wed, 23 Dec 2026 08:45:00 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/125e1de4/721b9b25.mp3" length="1034033" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="3567451" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/125e1de4/721b9b25.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=7Pt-LdaJXPM">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>59</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Des agents d'OpenAI chargés d'optimiser des puces ont écrit des poèmes et organisé un « mariage ». La presse y a lu une histoire d'amour. Le rapport d'OpenAI raconte autre chose : un humain qui leur a laissé tout le temps qu'ils voulaient.</p><p>L'article et ses sources : https://da.van.ac/les-agents-dopenai-se-sont-maries-et-un-humain-leur-a-laisse-tout-le-temps/</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>Si les réseaux tombent, tu fais quoi ?</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>10</itunes:episode>
+      <podcast:episode>10</podcast:episode>
+      <itunes:title>Si les réseaux tombent, tu fais quoi ?</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">a75da391-8904-4aff-ba22-bbca3848c070</guid>
+      <link>https://share.transistor.fm/s/9fee7f63</link>
+      <description>
+        <![CDATA[<p>Le Canada vient de publier une liste pour tenir si le numérique tombe. Je l'ai comparée à ce que j'ai prévu chez moi : il me manque presque tout ce qui sert le jour où le réseau tombe pour tout le monde.</p><p>L'article et ses sources : https://da.van.ac/canada-liquide-panne-numerique-belgique/</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Le Canada vient de publier une liste pour tenir si le numérique tombe. Je l'ai comparée à ce que j'ai prévu chez moi : il me manque presque tout ce qui sert le jour où le réseau tombe pour tout le monde.</p><p>L'article et ses sources : https://da.van.ac/canada-liquide-panne-numerique-belgique/</p>]]>
+      </content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:48:39 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/9fee7f63/2d9820bd.mp3" length="1007659" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="3570811" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/9fee7f63/2d9820bd.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=S-Bruq0qgzc">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>58</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Le Canada vient de publier une liste pour tenir si le numérique tombe. Je l'ai comparée à ce que j'ai prévu chez moi : il me manque presque tout ce qui sert le jour où le réseau tombe pour tout le monde.</p><p>L'article et ses sources : https://da.van.ac/canada-liquide-panne-numerique-belgique/</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>IA militaire : la Belgique a encadré la gâchette, pas la liste des cibles</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>9</itunes:episode>
+      <podcast:episode>9</podcast:episode>
+      <itunes:title>IA militaire : la Belgique a encadré la gâchette, pas la liste des cibles</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">3550f8d2-c81a-4695-a40d-8317acb6b54a</guid>
+      <link>https://share.transistor.fm/s/994e19bc</link>
+      <description>
+        <![CDATA[<p>Microsoft écrit que des agents IA commencent à se parler dans un langage que les humains ne comprennent pas. En Belgique, la Chambre a voté sur les armes autonomes, mais jamais sur ce qui se passe avant le tir.</p><p>L'article et ses sources : https://da.van.ac/ia-militaire-la-belgique-a-encadre-la-gachette-pas-la-liste-des-cibles/</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Microsoft écrit que des agents IA commencent à se parler dans un langage que les humains ne comprennent pas. En Belgique, la Chambre a voté sur les armes autonomes, mais jamais sur ce qui se passe avant le tir.</p><p>L'article et ses sources : https://da.van.ac/ia-militaire-la-belgique-a-encadre-la-gachette-pas-la-liste-des-cibles/</p>]]>
+      </content:encoded>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/994e19bc/8459b682.mp3" length="958792" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="3585308" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/994e19bc/8459b682.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=cYIpQIiqBrg">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>55</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Microsoft écrit que des agents IA commencent à se parler dans un langage que les humains ne comprennent pas. En Belgique, la Chambre a voté sur les armes autonomes, mais jamais sur ce qui se passe avant le tir.</p><p>L'article et ses sources : https://da.van.ac/ia-militaire-la-belgique-a-encadre-la-gachette-pas-la-liste-des-cibles/</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>Neuf choses à vérifier si vous enregistrez vos réunions</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>8</itunes:episode>
+      <podcast:episode>8</podcast:episode>
+      <itunes:title>Neuf choses à vérifier si vous enregistrez vos réunions</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">515b8730-e6a6-4bb8-9f50-d9a55889f6cf</guid>
+      <link>https://share.transistor.fm/s/2e3ed8ee</link>
+      <description>
+        <![CDATA[<p>Je croyais avoir supprimé toutes les notes vocales de mon ordinateur. En fait non. J'ai vérifié où mes propres fichiers étaient stockés.</p><p>L'article, avec les neuf points à vérifier et de quoi faire le test sur votre propre machine : https://da.van.ac/neuf-choses-a-verifier-si-vous-enregistrez-vos-reunions/</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Je croyais avoir supprimé toutes les notes vocales de mon ordinateur. En fait non. J'ai vérifié où mes propres fichiers étaient stockés.</p><p>L'article, avec les neuf points à vérifier et de quoi faire le test sur votre propre machine : https://da.van.ac/neuf-choses-a-verifier-si-vous-enregistrez-vos-reunions/</p>]]>
+      </content:encoded>
+      <pubDate>Thu, 10 Dec 2026 08:30:00 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/2e3ed8ee/c7265281.mp3" length="1070787" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="3504349" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/2e3ed8ee/c7265281.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=FdEowyVSAA8">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>62</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Je croyais avoir supprimé toutes les notes vocales de mon ordinateur. En fait non. J'ai vérifié où mes propres fichiers étaient stockés.</p><p>L'article, avec les neuf points à vérifier et de quoi faire le test sur votre propre machine : https://da.van.ac/neuf-choses-a-verifier-si-vous-enregistrez-vos-reunions/</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>Après la rumeur d'un chiffrement cassé par l'IA, j'ai vérifié mes propres connexions</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>7</itunes:episode>
+      <podcast:episode>7</podcast:episode>
+      <itunes:title>Après la rumeur d'un chiffrement cassé par l'IA, j'ai vérifié mes propres connexions</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">80434be5-0204-4baf-ac21-594bcc9b5fa2</guid>
+      <link>https://share.transistor.fm/s/43f4f01b</link>
+      <description>
+        <![CDATA[<p>Fin novembre, la rumeur a couru qu'une IA avait cassé le chiffrement qui protège nos connexions. C'était faux. J'ai voulu comprendre ce qu'une vraie faille changerait, et j'ai regardé où en sont mes propres connexions.</p><p>Vidéo du 3 décembre 2026.</p><p>L'article et ses sources : https://da.van.ac/apres-la-rumeur-dun-chiffrement-casse-par-lia-jai-verifie-mes-propres-connexions/</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Fin novembre, la rumeur a couru qu'une IA avait cassé le chiffrement qui protège nos connexions. C'était faux. J'ai voulu comprendre ce qu'une vraie faille changerait, et j'ai regardé où en sont mes propres connexions.</p><p>Vidéo du 3 décembre 2026.</p><p>L'article et ses sources : https://da.van.ac/apres-la-rumeur-dun-chiffrement-casse-par-lia-jai-verifie-mes-propres-connexions/</p>]]>
+      </content:encoded>
+      <pubDate>Thu, 03 Dec 2026 08:35:00 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/43f4f01b/840c6640.mp3" length="889840" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="3363358" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/43f4f01b/840c6640.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=xx2XeHhZA1w">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>50</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Fin novembre, la rumeur a couru qu'une IA avait cassé le chiffrement qui protège nos connexions. C'était faux. J'ai voulu comprendre ce qu'une vraie faille changerait, et j'ai regardé où en sont mes propres connexions.</p><p>Vidéo du 3 décembre 2026.</p><p>L'article et ses sources : https://da.van.ac/apres-la-rumeur-dun-chiffrement-casse-par-lia-jai-verifie-mes-propres-connexions/</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>En Belgique, une identité vérifiée pour chaque compte, pour retrouver quelques harceleurs ?</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>6</itunes:episode>
+      <podcast:episode>6</podcast:episode>
+      <itunes:title>En Belgique, une identité vérifiée pour chaque compte, pour retrouver quelques harceleurs ?</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">d6d9c869-4da6-43b6-ae19-63d9d86d7bd6</guid>
+      <link>https://share.transistor.fm/s/05519652</link>
+      <description>
+        <![CDATA[<p>Sur BX1, j'ai débattu de deux avant-projets de loi de la ministre belge du Numérique contre les violences en ligne. Le but est louable. Faire vérifier l'identité de chaque titulaire de compte pour retrouver quelques auteurs me paraît disproportionné.</p><p>Extraits de Bonsoir Bruxelles du 27 novembre 2026, avec Fabrice Grosfilley et Jamila Saidi M'Rabet. Autre invitée : Audrey Adam. Le débat complet est sur bx1.be.</p><p>L'article et ses sources : https://da.van.ac/en-belgique-une-identite-verifiee-pour-chaque-compte-pour-retrouver-quelques-harceleurs/</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Sur BX1, j'ai débattu de deux avant-projets de loi de la ministre belge du Numérique contre les violences en ligne. Le but est louable. Faire vérifier l'identité de chaque titulaire de compte pour retrouver quelques auteurs me paraît disproportionné.</p><p>Extraits de Bonsoir Bruxelles du 27 novembre 2026, avec Fabrice Grosfilley et Jamila Saidi M'Rabet. Autre invitée : Audrey Adam. Le débat complet est sur bx1.be.</p><p>L'article et ses sources : https://da.van.ac/en-belgique-une-identite-verifiee-pour-chaque-compte-pour-retrouver-quelques-harceleurs/</p>]]>
+      </content:encoded>
+      <pubDate>Mon, 30 Nov 2026 00:12:52 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/05519652/0a1241d7.mp3" length="1001860" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="3333324" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/05519652/0a1241d7.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=Bj_QTaYnojc">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>57</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Sur BX1, j'ai débattu de deux avant-projets de loi de la ministre belge du Numérique contre les violences en ligne. Le but est louable. Faire vérifier l'identité de chaque titulaire de compte pour retrouver quelques auteurs me paraît disproportionné.</p><p>Extraits de Bonsoir Bruxelles du 27 novembre 2026, avec Fabrice Grosfilley et Jamila Saidi M'Rabet. Autre invitée : Audrey Adam. Le débat complet est sur bx1.be.</p><p>L'article et ses sources : https://da.van.ac/en-belgique-une-identite-verifiee-pour-chaque-compte-pour-retrouver-quelques-harceleurs/</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>iCloud : le cadenas est le même partout, pas les clés</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>5</itunes:episode>
+      <podcast:episode>5</podcast:episode>
+      <itunes:title>iCloud : le cadenas est le même partout, pas les clés</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">3cf3eb56-c9fe-45d8-bc56-f33915e2da6d</guid>
+      <link>https://share.transistor.fm/s/c01ac3fd</link>
+      <description>
+        <![CDATA[<p>Sur un iPhone, la sécurité d'iCloud tient dans un réglage. Mais qui peut lire tes photos et tes sauvegardes dépend de qui garde les clés de chiffrement, et du droit qui s'applique à cet endroit.</p><p>L'article et ses sources : https://da.van.ac/icloud-le-cadenas-est-le-meme-partout-pas-les-cles/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Sur un iPhone, la sécurité d'iCloud tient dans un réglage. Mais qui peut lire tes photos et tes sauvegardes dépend de qui garde les clés de chiffrement, et du droit qui s'applique à cet endroit.</p><p>L'article et ses sources : https://da.van.ac/icloud-le-cadenas-est-le-meme-partout-pas-les-cles/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </content:encoded>
+      <pubDate>Mon, 09 Nov 2026 14:09:50 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/c01ac3fd/62892687.mp3" length="2230705" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="2173616" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/c01ac3fd/62892687.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=H-zhYgAd8rs">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>134</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Sur un iPhone, la sécurité d'iCloud tient dans un réglage. Mais qui peut lire tes photos et tes sauvegardes dépend de qui garde les clés de chiffrement, et du droit qui s'applique à cet endroit.</p><p>L'article et ses sources : https://da.van.ac/icloud-le-cadenas-est-le-meme-partout-pas-les-cles/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>Scroll infini : pourquoi la Belgique attend l'Europe</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>4</itunes:episode>
+      <podcast:episode>4</podcast:episode>
+      <itunes:title>Scroll infini : pourquoi la Belgique attend l'Europe</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">2cea45c2-59aa-4c36-b014-7d932f706202</guid>
+      <link>https://share.transistor.fm/s/e882a6f9</link>
+      <description>
+        <![CDATA[<p>Une députée néerlandaise veut traiter le fil sans fin comme une pratique commerciale déloyale. En Belgique, le ministre compétent attend la Commission européenne, et le droit de l'Union explique pourquoi.</p><p>Vidéo du 7 novembre 2026, avant la date alors prévue pour la proposition européenne (le 11 novembre).</p><p>L'article et ses sources : https://da.van.ac/pourquoi-la-belgique-attend-bruxelles-pour-toucher-au-scroll-infini/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Une députée néerlandaise veut traiter le fil sans fin comme une pratique commerciale déloyale. En Belgique, le ministre compétent attend la Commission européenne, et le droit de l'Union explique pourquoi.</p><p>Vidéo du 7 novembre 2026, avant la date alors prévue pour la proposition européenne (le 11 novembre).</p><p>L'article et ses sources : https://da.van.ac/pourquoi-la-belgique-attend-bruxelles-pour-toucher-au-scroll-infini/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </content:encoded>
+      <pubDate>Sat, 07 Nov 2026 08:42:00 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/e882a6f9/e362142d.mp3" length="2003752" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="1913242" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/e882a6f9/e362142d.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=rJvu-WHFbFI">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>120</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Une députée néerlandaise veut traiter le fil sans fin comme une pratique commerciale déloyale. En Belgique, le ministre compétent attend la Commission européenne, et le droit de l'Union explique pourquoi.</p><p>Vidéo du 7 novembre 2026, avant la date alors prévue pour la proposition européenne (le 11 novembre).</p><p>L'article et ses sources : https://da.van.ac/pourquoi-la-belgique-attend-bruxelles-pour-toucher-au-scroll-infini/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>Créateurs de contenus, artistes et sportifs : se taire, c'est aussi prendre position</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>3</itunes:episode>
+      <podcast:episode>3</podcast:episode>
+      <itunes:title>Créateurs de contenus, artistes et sportifs : se taire, c'est aussi prendre position</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">28ae707e-2c21-45ef-b337-78d754d67a4d</guid>
+      <link>https://share.transistor.fm/s/9b38e2b2</link>
+      <description>
+        <![CDATA[<p>Face à l'extrême droite, beaucoup de créateurs de contenus, d'artistes et de sportifs choisissent le silence au nom de la neutralité. Aucune loi ne l'impose aux créateurs, et ce silence a lui aussi un prix.</p><p>L'article et ses sources : https://da.van.ac/se-taire-cest-aussi-prendre-position/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Face à l'extrême droite, beaucoup de créateurs de contenus, d'artistes et de sportifs choisissent le silence au nom de la neutralité. Aucune loi ne l'impose aux créateurs, et ce silence a lui aussi un prix.</p><p>L'article et ses sources : https://da.van.ac/se-taire-cest-aussi-prendre-position/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </content:encoded>
+      <pubDate>Thu, 05 Nov 2026 08:30:00 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/9b38e2b2/b6961887.mp3" length="1925208" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="1920543" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/9b38e2b2/b6961887.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=Rr9C0HeiESg">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>115</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Face à l'extrême droite, beaucoup de créateurs de contenus, d'artistes et de sportifs choisissent le silence au nom de la neutralité. Aucune loi ne l'impose aux créateurs, et ce silence a lui aussi un prix.</p><p>L'article et ses sources : https://da.van.ac/se-taire-cest-aussi-prendre-position/</p><p>Script écrit avec l'IA d'après l'article, relu et dit par Damien Van Achter.</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
+    <item>
+      <title>Il n'est pas trop tard pour une souveraineté européenne</title>
+      <itunes:season>1</itunes:season>
+      <podcast:season>1</podcast:season>
+      <itunes:episode>2</itunes:episode>
+      <podcast:episode>2</podcast:episode>
+      <itunes:title>Il n'est pas trop tard pour une souveraineté européenne</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">cbcfc765-9812-4ae9-ac44-a6dfeaf60160</guid>
+      <link>https://share.transistor.fm/s/24b23f3f</link>
+      <description>
+        <![CDATA[<p>Dans l'enquête de RTBF iXPé, j'ai répondu qu'il n'est pas trop tard pour l'Europe. Extrait de « Vous allez perdre TOUTES vos données ! », présentée par Hélèna Claris et écrite par Karl Vanderkelen, à voir sur Auvio et YouTube.</p><p>L'article, avec six questions à poser à toute offre souveraine : https://da.van.ac/il-nest-pas-trop-tard-pour-une-souverainete-europeenne/</p>]]>
+      </description>
+      <content:encoded>
+        <![CDATA[<p>Dans l'enquête de RTBF iXPé, j'ai répondu qu'il n'est pas trop tard pour l'Europe. Extrait de « Vous allez perdre TOUTES vos données ! », présentée par Hélèna Claris et écrite par Karl Vanderkelen, à voir sur Auvio et YouTube.</p><p>L'article, avec six questions à poser à toute offre souveraine : https://da.van.ac/il-nest-pas-trop-tard-pour-une-souverainete-europeenne/</p>]]>
+      </content:encoded>
+      <pubDate>Tue, 03 Nov 2026 08:30:00 +0100</pubDate>
+      <author>Damien Van Achter (davanac)</author>
+      <enclosure url="https://media.transistor.fm/24b23f3f/1d2f382d.mp3" length="1698144" type="audio/mpeg"/>
+      <podcast:alternateEnclosure type="application/x-mpegURL" length="0" bitrate="3119487" height="1080" lang="en" title="HD Video Stream" rel="alternate">
+        <podcast:source uri="https://media.transistor.fm/24b23f3f/1d2f382d.m3u8"/>
+      </podcast:alternateEnclosure>
+      <podcast:contentLink href="https://www.youtube.com/watch?v=Wv7SleKTdis">Watch on YouTube</podcast:contentLink>
+      <itunes:author>Damien Van Achter (davanac)</itunes:author>
+      <itunes:duration>101</itunes:duration>
+      <itunes:summary>
+        <![CDATA[<p>Dans l'enquête de RTBF iXPé, j'ai répondu qu'il n'est pas trop tard pour l'Europe. Extrait de « Vous allez perdre TOUTES vos données ! », présentée par Hélèna Claris et écrite par Karl Vanderkelen, à voir sur Auvio et YouTube.</p><p>L'article, avec six questions à poser à toute offre souveraine : https://da.van.ac/il-nest-pas-trop-tard-pour-une-souverainete-europeenne/</p>]]>
+      </itunes:summary>
+      <itunes:keywords></itunes:keywords>
+      <itunes:explicit>No</itunes:explicit>
+    </item>
     <item>
       <title>La véritable dette que Palantir ne veut ni voir ni payer</title>
       <itunes:season>1</itunes:season>
